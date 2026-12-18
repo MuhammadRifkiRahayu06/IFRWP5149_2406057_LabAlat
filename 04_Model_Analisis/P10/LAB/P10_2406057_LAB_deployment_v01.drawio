@@ -1,0 +1,142 @@
+<mxfile host="Electron">
+  <diagram name="Page-1" id="5zVT9iSY7bii81Y2m3R1">
+    <mxGraphModel dx="2154" dy="1338" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="lx9V0PBjme-fN1CbtaYP-31" edge="1" parent="1" source="lx9V0PBjme-fN1CbtaYP-1" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.25;entryY=1;entryDx=0;entryDy=0;entryPerimeter=0;endArrow=none;endFill=0;exitX=0.507;exitY=-0.002;exitDx=0;exitDy=0;exitPerimeter=0;" target="lx9V0PBjme-fN1CbtaYP-3">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="530" y="215" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lx9V0PBjme-fN1CbtaYP-1" parent="1" style="verticalAlign=top;align=center;shape=cube;size=10;direction=south;fontStyle=0;html=1;boundedLbl=1;spacingLeft=5;whiteSpace=wrap;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="&amp;lt;&amp;lt;device&amp;gt;&amp;gt;&lt;div&gt;Perangkat Pengguna&lt;/div&gt;" vertex="1">
+          <mxGeometry height="350" width="250" x="130" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="lx9V0PBjme-fN1CbtaYP-3" parent="1" style="verticalAlign=top;align=center;shape=cube;size=10;direction=south;fontStyle=0;html=1;boundedLbl=1;spacingLeft=5;whiteSpace=wrap;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Server Aplikasi" vertex="1">
+          <mxGeometry height="710" width="320" x="510" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="lx9V0PBjme-fN1CbtaYP-5" parent="1" style="verticalAlign=top;align=center;shape=cube;size=10;direction=south;fontStyle=0;html=1;boundedLbl=1;spacingLeft=5;whiteSpace=wrap;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Server Basis Data" vertex="1">
+          <mxGeometry height="350" width="230" x="950" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="lx9V0PBjme-fN1CbtaYP-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;dashed=1;" value="" vertex="1">
+          <mxGeometry height="649" width="290" x="520" y="91" as="geometry" />
+        </mxCell>
+        <mxCell id="lx9V0PBjme-fN1CbtaYP-8" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&amp;lt;&amp;lt;executionEnvironment&amp;gt;&amp;gt;&lt;div&gt;Lingkungan eksekusi Aplikasi&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="190" x="575" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="lx9V0PBjme-fN1CbtaYP-13" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;dashed=1;endArrow=open;endFill=0;" target="lx9V0PBjme-fN1CbtaYP-11">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="285.0000000000002" y="152.5000000000001" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lx9V0PBjme-fN1CbtaYP-11" parent="1" style="html=1;dropTarget=0;whiteSpace=wrap;fillColor=#fff2cc;strokeColor=#d6b656;" value="&amp;lt;&amp;lt;component&amp;gt;&amp;gt;&lt;div&gt;Antarmuka Peminjaman&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="150" x="210" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="lx9V0PBjme-fN1CbtaYP-12" parent="lx9V0PBjme-fN1CbtaYP-11" style="shape=module;jettyWidth=8;jettyHeight=4;" value="" vertex="1">
+          <mxGeometry height="20" relative="1" width="20" x="1" as="geometry">
+            <mxPoint x="-27" y="7" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lx9V0PBjme-fN1CbtaYP-34" edge="1" parent="1" source="lx9V0PBjme-fN1CbtaYP-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=open;endFill=0;dashed=1;">
+          <mxGeometry relative="1" x="-0.3327" as="geometry">
+            <mxPoint x="245" y="123.78000000000002" as="sourcePoint" />
+            <mxPoint x="130" y="123.72999999999978" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lx9V0PBjme-fN1CbtaYP-14" parent="1" style="html=1;outlineConnect=0;whiteSpace=wrap;fillColor=#BCD9AE;shape=note;size=14;" value="&amp;lt;&amp;lt;artifact&amp;gt;&amp;gt;&lt;div&gt;Artarmuka Peminjaman&lt;/div&gt;" vertex="1">
+          <mxGeometry height="52.5" width="140" x="215" y="97.5" as="geometry" />
+        </mxCell>
+        <mxCell id="lx9V0PBjme-fN1CbtaYP-18" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=7;" value="&amp;lt;&amp;lt;manifest&amp;gt;&amp;gt;" vertex="1">
+          <mxGeometry width="20" x="300" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="lx9V0PBjme-fN1CbtaYP-29" edge="1" parent="1" source="lx9V0PBjme-fN1CbtaYP-21" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;dashed=1;endArrow=open;endFill=0;" target="lx9V0PBjme-fN1CbtaYP-22">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="lx9V0PBjme-fN1CbtaYP-41" edge="1" parent="1" source="lx9V0PBjme-fN1CbtaYP-21" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="lx9V0PBjme-fN1CbtaYP-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="lx9V0PBjme-fN1CbtaYP-21" parent="1" style="html=1;outlineConnect=0;whiteSpace=wrap;fillColor=#BCD9AE;shape=note;size=14;" value="&amp;lt;&amp;lt;artifact&amp;gt;&amp;gt;&lt;div&gt;Layanan&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;&amp;nbsp;Peminjaman&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="52.5" width="140" x="600" y="167.5" as="geometry" />
+        </mxCell>
+        <mxCell id="lx9V0PBjme-fN1CbtaYP-22" parent="1" style="html=1;dropTarget=0;whiteSpace=wrap;fillColor=#fff2cc;strokeColor=#d6b656;" value="&amp;lt;&amp;lt;component&amp;gt;&amp;gt;&lt;div&gt;Pengelola Peminjaman&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="150" x="595" y="260.5" as="geometry" />
+        </mxCell>
+        <mxCell id="lx9V0PBjme-fN1CbtaYP-23" parent="lx9V0PBjme-fN1CbtaYP-22" style="shape=module;jettyWidth=8;jettyHeight=4;" value="" vertex="1">
+          <mxGeometry height="20" relative="1" width="20" x="1" as="geometry">
+            <mxPoint x="-27" y="7" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lx9V0PBjme-fN1CbtaYP-30" edge="1" parent="1" source="lx9V0PBjme-fN1CbtaYP-24" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=open;endFill=0;dashed=1;" target="lx9V0PBjme-fN1CbtaYP-25">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="lx9V0PBjme-fN1CbtaYP-24" parent="1" style="html=1;outlineConnect=0;whiteSpace=wrap;fillColor=#BCD9AE;shape=note;size=14;" value="&amp;lt;&amp;lt;artifact&amp;gt;&amp;gt;&lt;div&gt;Layanan Peralatan&lt;/div&gt;" vertex="1">
+          <mxGeometry height="52.5" width="140" x="595" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="lx9V0PBjme-fN1CbtaYP-25" parent="1" style="html=1;dropTarget=0;whiteSpace=wrap;fillColor=#fff2cc;strokeColor=#d6b656;" value="&amp;lt;&amp;lt;component&amp;gt;&amp;gt;&lt;div&gt;Pengelola Peralatan&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="150" x="590" y="452" as="geometry" />
+        </mxCell>
+        <mxCell id="lx9V0PBjme-fN1CbtaYP-26" parent="lx9V0PBjme-fN1CbtaYP-25" style="shape=module;jettyWidth=8;jettyHeight=4;" value="" vertex="1">
+          <mxGeometry height="20" relative="1" width="20" x="1" as="geometry">
+            <mxPoint x="-27" y="7" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lx9V0PBjme-fN1CbtaYP-27" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontSize=11;" value="Node dan Artifact Basis Data (database) merupakan node tambahan yang digunakan untuk menjelaskan hubungan komunikasi dalam perancangan sistem yang akan dibuat" vertex="1">
+          <mxGeometry height="90.5" width="170" x="980" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="lx9V0PBjme-fN1CbtaYP-28" parent="1" style="html=1;outlineConnect=0;whiteSpace=wrap;fillColor=#BCD9AE;shape=note;size=14;" value="&amp;lt;&amp;lt;artifact&lt;div&gt;Basis Data LabAlat&lt;/div&gt;" vertex="1">
+          <mxGeometry height="52.5" width="140" x="1020" y="115" as="geometry" />
+        </mxCell>
+        <mxCell id="lx9V0PBjme-fN1CbtaYP-33" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Jalur Komunikasi" vertex="1">
+          <mxGeometry height="30" width="60" x="414" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="lx9V0PBjme-fN1CbtaYP-35" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=7;" value="&amp;lt;&amp;lt;deploy&amp;gt;&amp;gt;" vertex="1">
+          <mxGeometry width="20" x="166" y="113" as="geometry" />
+        </mxCell>
+        <mxCell id="lx9V0PBjme-fN1CbtaYP-43" edge="1" parent="1" source="lx9V0PBjme-fN1CbtaYP-21" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=open;endFill=0;dashed=1;exitX=-0.003;exitY=0.609;exitDx=0;exitDy=0;exitPerimeter=0;">
+          <mxGeometry relative="1" x="-0.3327" as="geometry">
+            <mxPoint x="605" y="199.25" as="sourcePoint" />
+            <mxPoint x="520" y="198.9799999999998" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lx9V0PBjme-fN1CbtaYP-44" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=7;" value="&amp;lt;&amp;lt;deploy&amp;gt;&amp;gt;" vertex="1">
+          <mxGeometry width="20" x="556" y="188.25" as="geometry" />
+        </mxCell>
+        <mxCell id="lx9V0PBjme-fN1CbtaYP-45" edge="1" parent="1" source="lx9V0PBjme-fN1CbtaYP-24" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=open;endFill=0;dashed=1;">
+          <mxGeometry relative="1" x="-0.3327" as="geometry">
+            <Array as="points">
+              <mxPoint x="580" y="390" />
+              <mxPoint x="580" y="390" />
+            </Array>
+            <mxPoint x="599.3" y="390.07249999999993" as="sourcePoint" />
+            <mxPoint x="520" y="389.9299999999998" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lx9V0PBjme-fN1CbtaYP-46" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=7;" value="&amp;lt;&amp;lt;deploy&amp;gt;&amp;gt;" vertex="1">
+          <mxGeometry width="20" x="551" y="379" as="geometry" />
+        </mxCell>
+        <mxCell id="lx9V0PBjme-fN1CbtaYP-49" edge="1" parent="1" source="lx9V0PBjme-fN1CbtaYP-28" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=open;endFill=0;dashed=1;">
+          <mxGeometry relative="1" x="-0.3327" as="geometry">
+            <Array as="points">
+              <mxPoint x="1010" y="140.23" />
+              <mxPoint x="1010" y="140.23" />
+            </Array>
+            <mxPoint x="1035" y="140.5" as="sourcePoint" />
+            <mxPoint x="950" y="140.2299999999998" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lx9V0PBjme-fN1CbtaYP-50" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=7;" value="&amp;lt;&amp;lt;deploy&amp;gt;&amp;gt;" vertex="1">
+          <mxGeometry width="20" x="979" y="129.5" as="geometry" />
+        </mxCell>
+        <mxCell id="lx9V0PBjme-fN1CbtaYP-53" edge="1" parent="1" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.226;entryY=0.001;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=none;endFill=0;" target="lx9V0PBjme-fN1CbtaYP-3">
+          <mxGeometry relative="1" x="-0.0858" as="geometry">
+            <mxPoint x="950" y="200" as="sourcePoint" />
+            <mxPoint x="828.0799999999999" y="203.21000000000004" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lx9V0PBjme-fN1CbtaYP-54" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Jalur Komunikasi" vertex="1">
+          <mxGeometry height="30" width="60" x="860" y="200" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
